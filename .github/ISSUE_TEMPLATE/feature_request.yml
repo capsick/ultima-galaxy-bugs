@@ -1,0 +1,57 @@
+name: Feature Request
+description: Suggest a new feature, mechanic, or improvement for Ultima Galaxy
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Screen
+      options:
+        - Arena (Combat / Match)
+        - Cards / Balance / Abilities
+        - Collection / Deck Builder
+        - Evolution Lab
+        - Store / Packs
+        - Reactor
+        - Transfer Market
+        - World Map / Wells
+        - Directives / Events / Season Pass
+        - UI / UX / Audio / VFX
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Impact / Priority
+      options:
+        - Nice to have
+        - Medium improvement
+        - High impact for players
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      placeholder: Briefly describe what feels inconvenient or missing right now
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed idea / solution
+      placeholder: Describe how it should work
+    validations:
+      required: true
+
+  - type: textarea
+    id: mockups
+    attributes:
+      label: References / Screenshots (optional)
+      description: Drag & drop or paste (Ctrl+V) examples, mockups, or screenshots here
+    validations:
+      required: false
