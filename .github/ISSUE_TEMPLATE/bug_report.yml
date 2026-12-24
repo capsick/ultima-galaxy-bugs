@@ -1,0 +1,67 @@
+name: Bug Report
+description: Report a bug in Ultima Galaxy (with screenshot)
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: screen
+    attributes:
+      label: Screen / Tab
+      options:
+        - Arena (Match / Combat)
+        - Collection / Deck Builder
+        - Evolution Lab
+        - Store / Pack Opening
+        - Reactor
+        - Transfer Market
+        - World Map / Wells
+        - Directives / Events / Season Pass
+        - Auth / Onboarding
+        - Admin Panel
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical (crash / cannot play / lost currency or cards)
+        - High (broken mechanic or flow)
+        - Medium (visual or minor bug)
+        - Low (typo / polish)
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See error ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected vs Actual
+      placeholder: What should happen vs what actually happened
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot / Video
+      description: Drag & drop or paste (Ctrl+V) screenshots here
+    validations:
+      required: false
+
+  - type: input
+    id: device
+    attributes:
+      label: Device / Browser
+      placeholder: e.g. Windows / Chrome, iPhone Safari
